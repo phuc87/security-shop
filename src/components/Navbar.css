@@ -1,0 +1,126 @@
+/* ==========================================================================
+   1. KHUNG BO NGOÀI NAVBAR - ĐÃ THÊM CỐ ĐỊNH (FIXED) TRÊN ĐẦU
+   ========================================================================== */
+.secure-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Cố định thanh Menu khi cuộn trang */
+  position: fixed;      /* Khóa chặt vị trí */
+  top: 0;               /* Dính trên cùng */
+  left: 0;              /* Tràn từ cạnh trái */
+  width: 100%;          /* Chiếm hết chiều rộng màn hình */
+  z-index: 1000;        /* Nổi lên trên mọi thành phần khác */
+  box-sizing: border-box; /* Giữ padding không làm tràn chiều rộng */
+}
+
+/* ==========================================================================
+   2. CỤM LOGO SECURESERVICE
+   ========================================================================== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;           /* Khoảng cách giữa icon khiên và chữ */
+  cursor: pointer;
+}
+
+.shield-icon {
+  width: 28px;         
+  height: 28px;        
+  display: flex;
+  align-items: center;
+}
+
+/* Sửa chữ SecureService sang màu xanh đen chủ đạo */
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;      
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   3. MENU ĐIỀU HƯỚNG Ở GIỮA
+   ========================================================================== */
+.navbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-item {
+  font-size: 15px;
+  font-weight: 500;
+  color: #4b5563; /* Màu xám trầm ban đầu */
+  cursor: pointer;
+  padding-bottom: 6px;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+/* Hover đổi sang màu xanh đen tinh tế */
+.nav-item:hover {
+  color: #0f172a; 
+}
+
+/* Khi trang đó đang được chọn (Active) */
+.nav-item.active {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Đường gạch chân khi Active chuyển sang Xanh đen */
+.nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #0f172a; 
+  border-radius: 2px;
+}
+
+/* ==========================================================================
+   4. CỤM TIỆN ÍCH & NÚT ĐĂNG NHẬP BÊN PHẢI
+   ========================================================================== */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.action-icon {
+  font-size: 20px;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.action-icon:hover {
+  color: #0f172a;
+}
+
+/* Nút Đăng Nhập đổi sang màu Xanh đen mạnh mẽ */
+.login-button {
+  display: flex;
+  align-items: center;
+  background-color: #0f172a; 
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px; 
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Hiệu ứng sáng nhẹ khi hover vào nút */
+.login-button:hover {
+  background-color: #1e293b; 
+}

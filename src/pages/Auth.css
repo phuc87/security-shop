@@ -1,0 +1,138 @@
+.auth-page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc; /* Nền xám nhạt */
+  padding: 120px 20px 60px 20px; /* Tránh cấn Navbar cố định */
+  box-sizing: border-box;
+}
+
+.auth-card-box {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  padding: 40px;
+}
+
+.auth-card-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-card-header h2 {
+  font-size: 26px;
+  color: #0f172a; /* Xanh đen */
+  font-weight: 800;
+  margin: 0 0 8px 0;
+}
+
+.auth-card-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.auth-main-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Khung bọc input chứa icon nằm bên trong */
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field-icon {
+  position: absolute;
+  left: 14px;
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+.input-with-icon input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  padding: 12px 12px 12px 42px; /* Chừa khoảng trống bên trái cho icon */
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.input-with-icon input:focus {
+  border-color: #0f172a;
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.08);
+}
+
+.forgot-pwd-link {
+  text-align: right;
+  font-size: 13px;
+  color: #64748b;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.forgot-pwd-link:hover {
+  color: #0f172a;
+}
+
+/* Nút Submit xanh đen mạnh mẽ */
+.auth-submit-btn {
+  background-color: #0f172a;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+.auth-submit-btn:hover {
+  background-color: #1e293b;
+}
+
+/* Phần chuyển đổi Đăng ký / Đăng nhập dưới đáy */
+.auth-switch-footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #475569;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 20px;
+}
+
+.auth-switch-footer span {
+  color: #3b82f6; /* Màu xanh nước biển tạo điểm nhấn link link */
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-switch-footer span:hover {
+  text-decoration: underline;
+}

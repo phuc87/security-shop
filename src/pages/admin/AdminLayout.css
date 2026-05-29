@@ -1,0 +1,125 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+/* 1. THANH MENU SIDEBAR BÊN TRÁI */
+.admin-sidebar {
+  width: 260px;
+  background-color: #0f172a; /* Màu xanh đen chủ đạo */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.admin-logo {
+  padding: 25px;
+  text-align: center;
+  border-bottom: 1px solid #1e293b;
+}
+
+.admin-logo h3 {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: white;
+}
+
+.admin-logo span {
+  color: #3b82f6; /* Chữ ADMIN màu xanh công nghệ nổi bật */
+}
+
+.admin-menu {
+  flex: 1;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-menu-item {
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  color: #94a3b8;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.admin-menu-item:hover, .admin-menu-item.active {
+  color: white;
+  background-color: #1e293b;
+  border-left: 4px solid #3b82f6;
+}
+
+.admin-sidebar-footer {
+  border-top: 1px solid #1e293b;
+  padding: 10px 0;
+}
+
+.logout:hover {
+  color: #ef4444 !important; /* Di chuột vào nút Đăng xuất sẽ chuyển đỏ */
+}
+
+/* 2. KHU VỰC NỘI DUNG BÊN PHẢI */
+.admin-main-content {
+  flex: 1;
+  margin-left: 260px; /* Đẩy qua phải để chừa chỗ cho Sidebar fixed */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.admin-topbar {
+  background: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-topbar h4 { 
+  margin: 0; 
+  color: #0f172a; 
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.admin-avatar-mini {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.admin-page-body {
+  padding: 30px;
+  flex: 1;
+}

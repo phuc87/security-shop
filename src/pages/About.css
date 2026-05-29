@@ -1,0 +1,187 @@
+.intro-page-container {
+  max-width: 100%;
+  margin: 0 auto;
+  margin-top: 60px; /* Tránh cấn Navbar cố định */
+  font-family: sans-serif;
+  color: #1e293b;
+  background-color: #f8fafc;
+  padding-bottom: 60px;
+}
+
+/* 1. HERO BANNER */
+.intro-hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  position: relative;
+}
+
+.intro-hero-banner h1 {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.intro-hero-banner p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.explore-now-btn {
+  background-color: white;
+  color: #0f172a;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.explore-now-btn:hover {
+  background-color: #f1f5f9;
+  transform: translateY(-2px);
+}
+
+/* 2. CÂU CHUYỆN THƯƠNG HIỆU */
+.intro-story-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.story-content {
+  flex: 2;
+}
+
+.story-content h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.story-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background-color: #0f172a;
+  border-radius: 2px;
+}
+
+.story-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.story-stats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  color: #0f172a;
+  margin: 0 0 5px 0;
+  font-weight: 800;
+}
+
+.stat-card p {
+  margin: 0;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* 3. GIÁ TRỊ CỐT LÕI */
+.intro-values-section {
+  max-width: 1200px;
+  margin: 40px auto 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: flex;
+  gap: 25px;
+}
+
+.value-card {
+  flex: 1;
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+}
+
+.value-icon {
+  font-size: 36px;
+  color: #0f172a;
+  background-color: #f1f5f9;
+  padding: 15px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.value-card h3 {
+  font-size: 18px;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+  font-weight: 700;
+}
+
+.value-card p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .intro-story-section, .values-grid {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,168 @@
+.contact-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 100px; /* Tránh cấn Navbar cố định */
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-header h1 {
+  font-size: 32px;
+  color: #0f172a;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.contact-header p {
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Layout chia đôi */
+.contact-main-layout {
+  display: flex;
+  gap: 40px;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.03);
+}
+
+/* CỘT TRÁI: THÔNG TIN */
+.contact-info-sidebar {
+  flex: 1;
+  background-color: #0f172a; /* Nền xanh đen chủ đạo */
+  color: white;
+  padding: 40px;
+}
+
+.contact-info-sidebar h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.sidebar-subtext {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.info-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.info-meta-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.meta-icon {
+  font-size: 20px;
+  color: #3b82f6; /* Điểm nhấn màu xanh công nghệ nhẹ */
+  background: rgba(59, 130, 246, 0.1);
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.info-meta-item h4 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.info-meta-item p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* CỘT PHẢI: FORM */
+.contact-form-block {
+  flex: 1.4;
+  padding: 40px;
+}
+
+.contact-form-block h2 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 20px;
+}
+
+.input-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.input-box label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.input-box input, .input-box textarea {
+  border: 1px solid #cbd5e1;
+  padding: 12px 15px;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.input-box input:focus, .input-box textarea:focus {
+  border-color: #0f172a;
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.08);
+}
+
+.submit-contact-btn {
+  background-color: #0f172a;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+.submit-contact-btn:hover {
+  background-color: #1e293b;
+}
+
+/* Responsive màn hình nhỏ */
+@media (max-width: 768px) {
+  .contact-main-layout {
+    flex-direction: column;
+  }
+  .form-group-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
